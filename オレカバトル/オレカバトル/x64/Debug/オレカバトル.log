@@ -1,0 +1,6 @@
+﻿  Mian.cpp
+C:\Users\student\Downloads\SaturDayRepository\オレカバトル\Mian.cpp(5,10): error C1083: include ファイルを開けません。'SelectScene.h':No such file or directory
+  MouseInput.cpp
+C:\Users\student\Downloads\SaturDayRepository\オレカバトル\MouseInput.cpp(12,27): error C3490: 'x' は const オブジェクトを通じてアクセスされているため変更できません
+  TitleScene.cpp
+  コードを生成中...
